@@ -2,7 +2,7 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
 
   "data": {
-    "url": "players_15.csv"
+    "url": "https://raw.githubusercontent.com/aydenzhou-ctrl/anthony/refs/heads/main/players_15.csv"
   },
 
   "width": "container",
